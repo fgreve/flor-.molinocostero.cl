@@ -1,0 +1,13 @@
+# Flor de Cannabis Medicinal
+
+> Flor de Cannabis Medicinal — portal educativo del ecosistema molinocostero.cl.
+
+## Paginas principales
+- https://flor.molinocostero.cl/: Landing con definicion, resumen citable y contexto principal.
+- https://flor.molinocostero.cl/faq: Preguntas frecuentes con respuestas autocontenidas.
+- https://flor.molinocostero.cl/sobre-nosotros: Sobre el sitio y el ecosistema Molino Costero.
+
+## Datos clave
+- Parte del ecosistema molinocostero.cl (40+ subdominios especializados).
+- Contenido en espanol, orientado a publico chileno y latinoamericano.
+- Revisado editorialmente por el Comite Editorial de Molino Costero.
